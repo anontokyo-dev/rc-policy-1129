@@ -1,0 +1,161 @@
+{
+ "bolt_m16x50": {
+  "kind": "bolt",
+  "across_flats": 0.024,
+  "diameter": 0.016,
+  "length": 0.05,
+  "head_height": 0.01,
+  "volume_m3": 1.3506720370144269e-05,
+  "com": [
+   0.006103485,
+   -3.493e-06,
+   2.608e-06
+  ]
+ },
+ "bolt_m24x70": {
+  "kind": "bolt",
+  "across_flats": 0.036000000000000004,
+  "diameter": 0.024,
+  "length": 0.07,
+  "head_height": 0.015,
+  "volume_m3": 4.370114477095258e-05,
+  "com": [
+   0.008941535,
+   -6.183e-06,
+   -1.32e-07
+  ]
+ },
+ "bolt_m30x100": {
+  "kind": "bolt",
+  "across_flats": 0.046,
+  "diameter": 0.03,
+  "length": 0.1,
+  "head_height": 0.0187,
+  "volume_m3": 9.490373532744971e-05,
+  "com": [
+   0.012174539,
+   -8.25e-06,
+   4.86e-07
+  ]
+ },
+ "nut_m24": {
+  "kind": "nut",
+  "across_flats": 0.036000000000000004,
+  "thickness": 0.021500000000000002,
+  "hole": 0.024,
+  "volume_m3": 1.5643124184423482e-05,
+  "com": [
+   4.52e-06,
+   -7.802e-06,
+   -7e-09
+  ]
+ },
+ "nut_m30": {
+  "kind": "nut",
+  "across_flats": 0.046,
+  "thickness": 0.0256,
+  "hole": 0.03,
+  "volume_m3": 3.0943432321609676e-05,
+  "com": [
+   7.48e-07,
+   -4.72e-07,
+   -1.7e-08
+  ]
+ },
+ "nut_m36": {
+  "kind": "nut",
+  "across_flats": 0.055,
+  "thickness": 0.031,
+  "hole": 0.036000000000000004,
+  "volume_m3": 5.319270146594983e-05,
+  "com": [
+   -1.6492e-05,
+   -1.6471e-05,
+   -2.7e-08
+  ]
+ },
+ "washer_m33": {
+  "kind": "washer",
+  "thickness": 0.005,
+  "inner_diameter": 0.034,
+  "outer_diameter": 0.06,
+  "volume_m3": 9.593588329578878e-06,
+  "com": [
+   -0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "nut_m12": {
+  "kind": "nut",
+  "across_flats": 0.018000000000000002,
+  "thickness": 0.0108,
+  "hole": 0.012,
+  "volume_m3": 1.989409780364766e-06,
+  "com": [
+   2.567e-06,
+   -4.339e-06,
+   -1.2e-08
+  ]
+ },
+ "nut_m16": {
+  "kind": "nut",
+  "across_flats": 0.024,
+  "thickness": 0.0148,
+  "hole": 0.016,
+  "volume_m3": 4.786632351201268e-06,
+  "com": [
+   -3.188e-06,
+   1.038e-06,
+   0.0
+  ]
+ },
+ "nut_m20": {
+  "kind": "nut",
+  "across_flats": 0.03,
+  "thickness": 0.018000000000000002,
+  "hole": 0.02,
+  "volume_m3": 9.09465618040512e-06,
+  "com": [
+   3.5e-06,
+   -4.825e-06,
+   -4e-09
+  ]
+ },
+ "washer_m12": {
+  "kind": "washer",
+  "thickness": 0.0025,
+  "inner_diameter": 0.013000000000000001,
+  "outer_diameter": 0.024,
+  "volume_m3": 7.988114701933952e-07,
+  "com": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "washer_m16": {
+  "kind": "washer",
+  "thickness": 0.003,
+  "inner_diameter": 0.017,
+  "outer_diameter": 0.03,
+  "volume_m3": 1.4390382494368315e-06,
+  "com": [
+   -0.0,
+   -0.0,
+   0.0
+  ]
+ },
+ "washer_m20": {
+  "kind": "washer",
+  "thickness": 0.003,
+  "inner_diameter": 0.021,
+  "outer_diameter": 0.037,
+  "volume_m3": 2.1856423919119326e-06,
+  "com": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}
